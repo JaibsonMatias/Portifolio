@@ -55,3 +55,7 @@ Depois acesse `http://localhost:8000`.
 ## Autor
 
 [Jaibson Bezerra Matias](https://github.com/JaibsonMatias)
+
+## Contribuição
+
+Consulte [`CONTRIBUTING.md`](CONTRIBUTING.md) para o padrão de commits e orientações de contribuição.
