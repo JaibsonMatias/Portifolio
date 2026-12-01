@@ -1,5 +1,9 @@
 # Portfólio Profissional — Jaibson Matias
 
+[![Site online](https://img.shields.io/badge/site-online-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://jaibsonmat.netlify.app/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+
 Portfólio profissional desenvolvido para apresentar minha trajetória, experiência, competências e projetos.
 
 > **Acesse a versão publicada:** [jaibsonmat.netlify.app](https://jaibsonmat.netlify.app/)
