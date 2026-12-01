@@ -1,6 +1,8 @@
 # Portfólio — Jaibson Matias
 
-Portfólio pessoal desenvolvido para apresentar minha trajetória, habilidades e projetos na área de desenvolvimento web.
+Portfólio profissional desenvolvido para apresentar minha trajetória, experiência, competências e projetos.
+
+> **Acesse a versão publicada:** [jaibsonmat.netlify.app](https://jaibsonmat.netlify.app/)
 
 ## Demonstração local
 
@@ -40,7 +42,7 @@ Depois acesse `http://localhost:8000`.
 
 ## Melhorias planejadas
 
-- Publicar uma demonstração online;
+- manter a demonstração online atualizada;
 - substituir os projetos fictícios por links para projetos reais;
 - adicionar links reais para as redes sociais;
 - revisar acessibilidade, SEO e desempenho;
