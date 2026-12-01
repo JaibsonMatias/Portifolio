@@ -1,4 +1,5 @@
 # Portfólio Profissional — Jaibson Matias
+[![Quality](https://github.com/JaibsonMatias/Portifolio/actions/workflows/quality.yml/badge.svg)](https://github.com/JaibsonMatias/Portifolio/actions/workflows/quality.yml)
 
 [![Site online](https://img.shields.io/badge/site-online-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://jaibsonmat.netlify.app/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
