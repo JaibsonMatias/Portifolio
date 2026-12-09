@@ -27,7 +27,7 @@ body {
       1px 5px 0 grey, 1px 6px 0 grey, 1px 7px 0 grey, 1px 8px 0 grey,
       5px 13px 15px black;
   }
-  
+
   .threeD:hover {
     transition: 0.3s;
     transform: scale(1.1)translate(-50%, -50%);
@@ -52,13 +52,13 @@ body {
 .menu ul {
     position: relative;
     display: flex;
-    
+
 }
 
 .menu ul li {
     position: relative;
     list-style-type: none;
-    
+
 }
 
 .menu ul li a {
@@ -93,7 +93,7 @@ body {
 .indicador {
     position: absolute;
     bottom: -19px;
-    left: 34px;
+    left: 0;
     width: 25px;
     height: 36px;
     background: #7d2ae8;
@@ -112,7 +112,7 @@ body {
     background: white;
     border-bottom-right-radius: 20px;
     box-shadow: 0 10px #7d2ae8;
-    
+
 }
 
 .indicador::after {
@@ -125,7 +125,51 @@ body {
     background: white;
     border-bottom-left-radius: 20px;
     box-shadow: 0 10px #7d2ae8;
-    
+
 }
 
- 
+@media (max-width: 600px) {
+    body {
+        padding: 24px;
+    }
+
+    .threeD {
+        max-width: 90vw;
+        font-size: clamp(1.5rem, 8vw, 2.5rem);
+        text-align: center;
+        white-space: normal;
+    }
+
+    .menu {
+        width: min(90vw, 500px);
+        height: 96px;
+        border-radius: 16px;
+    }
+
+    .menu ul li a {
+        width: min(22vw, 90px);
+        height: 96px;
+    }
+
+    .menu ul li a i {
+        font-size: clamp(26px, 8vw, 38px);
+    }
+
+}
+
+.menu a:focus-visible {
+    outline: 3px solid #111827;
+    outline-offset: -8px;
+    border-radius: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

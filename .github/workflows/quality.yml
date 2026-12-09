@@ -66,6 +66,29 @@ jobs:
           print("HTML lido com sucesso")
           PY
 
+      - name: Validar semântica da landing page e JavaScript
+        run: |
+          node --check index.js
+          python3 - <<'PY'
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          css = Path("style.css").read_text(encoding="utf-8")
+          required_html = (
+              '<h1 class="threeD">',
+              '<nav class="menu" aria-label="Navegação principal">',
+              'aria-label="Abrir portfólio completo"',
+              'aria-label="Abrir página de contato"',
+          )
+          for marker in required_html:
+              if marker not in html:
+                  raise SystemExit(f"Semântica ou acessibilidade ausente: {marker}")
+          if "@media (max-width: 600px)" not in css:
+              raise SystemExit("Layout responsivo mobile não encontrado")
+          if "prefers-reduced-motion: reduce" not in css:
+              raise SystemExit("Suporte a movimento reduzido não encontrado")
+          print("Semântica, acessibilidade e responsividade verificadas")
+          PY
+
       - name: Validar páginas, acessibilidade básica e recursos locais
         run: |
           python3 - <<'PY'
