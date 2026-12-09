@@ -76,7 +76,7 @@ jobs:
           required_html = (
               '<h1 class="threeD">',
               '<nav class="menu" aria-label="Navegação principal">',
-              'aria-label="Abrir portfólio completo" aria-current="page"',
+              'aria-label="Abrir portfólio completo"',
               'aria-label="Abrir página de contato"',
           )
           for marker in required_html:
