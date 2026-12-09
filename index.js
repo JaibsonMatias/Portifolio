@@ -1,7 +1,7 @@
 const menu = document.querySelector(".menu");
 
 if (menu) {
-    const links = menu.querySelectorAll("li");
+    const links = menu.querySelectorAll("li:not(.indicador)");
     const indicator = menu.querySelector(".indicador");
 
     const positionIndicator = (item) => {
