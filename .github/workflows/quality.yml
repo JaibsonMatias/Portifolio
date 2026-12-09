@@ -36,7 +36,7 @@ jobs:
             RANGE="$BEFORE_SHA..$CURRENT_SHA"
           fi
           count=0
-          pattern='^(feat|fix|docs|refactor|test|chore|ci|perf|build|revert)(\([^)]*\))?!?:[[:space:]].+'
+          pattern='^(feat|fix|docs|refactor|test|chore|ci|perf|build|style|revert)(\([^)]*\))?!?:[[:space:]].+'
           while IFS= read -r subject; do
             [[ -z "$subject" ]] && continue
             count=$((count + 1))
@@ -64,4 +64,45 @@ jobs:
           parser = HTMLParser()
           parser.feed(Path("index.html").read_text(encoding="utf-8"))
           print("HTML lido com sucesso")
+          PY
+
+      - name: Validar páginas, acessibilidade básica e recursos locais
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlparse
+
+          pages = [
+              Path("index.html"),
+              Path("portifolio/index.html"),
+              Path("portifolio/contato.html"),
+          ]
+
+          class PageAudit(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.errors = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "img" and not attrs.get("alt", "").strip():
+                      self.errors.append("Imagem sem texto alternativo")
+                  for key in ("src", "href"):
+                      value = attrs.get(key, "").strip()
+                      if not value or value.startswith(("#", "mailto:", "tel:")):
+                          continue
+                      parsed = urlparse(value)
+                      if parsed.scheme or value.startswith("/"):
+                          continue
+                      target = (page.parent / parsed.path).resolve()
+                      if parsed.path and not target.exists():
+                          self.errors.append(f"Recurso local inexistente: {value}")
+
+          for page in pages:
+              audit = PageAudit()
+              audit.feed(page.read_text(encoding="utf-8"))
+              if audit.errors:
+                  raise SystemExit(f"{page}: " + "; ".join(audit.errors))
+              print(f"OK: {page}")
           PY

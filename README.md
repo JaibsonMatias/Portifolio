@@ -48,8 +48,8 @@ Depois acesse `http://localhost:8000`.
 ## Melhorias planejadas
 
 - manter a demonstração online atualizada;
-- substituir os projetos fictícios por links para projetos reais;
-- adicionar links reais para as redes sociais;
+- manter os projetos selecionados sincronizados com os repositórios e demonstrações publicados;
+- revisar periodicamente os links profissionais e os canais de contato;
 - revisar acessibilidade, SEO e desempenho;
 - adicionar screenshots e uma seção de projetos com tecnologias e resultados.
 
