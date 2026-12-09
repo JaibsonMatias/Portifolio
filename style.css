@@ -93,7 +93,7 @@ body {
 .indicador {
     position: absolute;
     bottom: -19px;
-    left: 34px;
+    left: 0;
     width: 25px;
     height: 36px;
     background: #7d2ae8;
@@ -155,9 +155,6 @@ body {
         font-size: clamp(26px, 8vw, 38px);
     }
 
-    .indicador {
-        left: calc((min(22vw, 90px) - 25px) / 2);
-    }
 }
 
 .menu a:focus-visible {
