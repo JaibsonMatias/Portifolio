@@ -128,4 +128,51 @@ body {
     
 }
 
- 
+@media (max-width: 600px) {
+    body {
+        padding: 24px;
+    }
+
+    .threeD {
+        max-width: 90vw;
+        font-size: clamp(1.5rem, 8vw, 2.5rem);
+        text-align: center;
+        white-space: normal;
+    }
+
+    .menu {
+        width: min(90vw, 500px);
+        height: 96px;
+        border-radius: 16px;
+    }
+
+    .menu ul li a {
+        width: min(22vw, 90px);
+        height: 96px;
+    }
+
+    .menu ul li a i {
+        font-size: clamp(26px, 8vw, 38px);
+    }
+
+    .indicador {
+        left: calc((min(22vw, 90px) - 25px) / 2);
+    }
+}
+
+.menu a:focus-visible {
+    outline: 3px solid #111827;
+    outline-offset: -8px;
+    border-radius: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
