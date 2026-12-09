@@ -45,6 +45,10 @@ Depois acesse `http://localhost:8000`.
     └── assets/          # Imagens, ícones e recursos visuais
 ```
 
+## Acessibilidade e responsividade
+
+A navegação da página inicial usa um landmark `nav` com rótulo acessível, links identificáveis por leitores de tela, indicador visual decorativo oculto da árvore de acessibilidade e foco visível para teclado. O JavaScript posiciona o indicador a partir da largura real dos itens e recalcula sua posição quando a janela muda de tamanho. O CSS adapta espaçamentos e tamanhos para telas pequenas e respeita `prefers-reduced-motion`.
+
 ## Melhorias planejadas
 
 - manter a demonstração online atualizada;
